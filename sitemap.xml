@@ -4,62 +4,87 @@
 
   <url>
        <loc>https://hbertrand.com/</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>1.0000</priority>
   </url>
   <url>
-       <loc>https://hbertrand.com/about.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <loc>https://hbertrand.com/homeGen.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://hbertrand.com/theDance.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <loc>https://hbertrand.com/homeAnim.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://hbertrand.com/jestersAnimation.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <loc>https://hbertrand.com/homeChar.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://hbertrand.com/unrealDemonstration.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <loc>https://hbertrand.com/homeEnviro.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
-       <loc>https://hbertrand.com/barkleyVideo.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://hbertrand.com/spritiBear.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://hbertrand.com/angels.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://hbertrand.com/projectFire.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://hbertrand.com/nextAiY.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
-       <priority>0.8000</priority>
-  </url>
-  <url>
-       <loc>https://hbertrand.com/gallery.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <loc>https://hbertrand.com/homeGame.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.8000</priority>
   </url>
   <url>
        <loc>https://hbertrand.com/index.html</loc>
-       <lastmod>2026-10-22T19:20:53+00:00</lastmod>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/about.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/theDance.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/jestersAnimation.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/unrealDemonstration.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/barkleyVideo.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/spritiBear.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/angels.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/projectFire.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/nextAiY.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
+       <priority>0.6400</priority>
+  </url>
+  <url>
+       <loc>https://hbertrand.com/gallery.html</loc>
+       <lastmod>2026-12-19T00:03:54+00:00</lastmod>
        <priority>0.6400</priority>
   </url>
 </urlset>
